@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: relationship-trust-maintenance
+  version: 1.0.0
+  display_name: Relationship & Trust Maintenance
+  description: 'PERMA-R: Pflegt die Kundenbeziehung durch Follow-ups, Verlaesslichkeit und passende Tonalitaet. Erstellt Kontaktplaene
+    und Check-in-Rhythmen.'
+  repository: https://github.com/philippfrenzel/relationship-trust-maintenance
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+  - perma
+  - relationship
+  - trust
+  - follow-up
+  - coaching
+spec:
+  skills:
+  - name: relationship-trust-maintenance
+    display_name: Relationship & Trust Maintenance
+    description: 'PERMA-R: Pflegt die Kundenbeziehung durch Follow-ups, Verlaesslichkeit und passende Tonalitaet. Erstellt
+      Kontaktplaene und Check-in-Rhythmen.'
+    path: ./skills/SKILL.md
+    tags:
+    - perma
+    - beziehung
+    - vertrauen
